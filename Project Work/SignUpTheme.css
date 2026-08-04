@@ -1,0 +1,152 @@
+/* ==========================
+        DARK THEME
+   ========================== */
+
+
+body{
+    transition: background .3s ease, color .3s ease;
+}
+
+
+/* Main Background */
+
+.dark body,
+body.dark{
+    background:#111;
+    color:white;
+}
+
+
+/* Container */
+
+.dark .container{
+    color:white;
+}
+
+
+/* Form Box */
+
+.dark .form-box{
+
+    background:#1e1e1e;
+
+    box-shadow:
+    0 -4px 3px #4ECDC4,
+    0 15px 35px rgba(0,0,0,.5);
+
+}
+
+
+/* Heading */
+
+.dark h1{
+    color:white;
+}
+
+
+/* Subtitle */
+
+.dark .subtitle{
+    color:#cccccc;
+}
+
+
+/* Labels */
+
+.dark label{
+    color:white;
+}
+
+
+/* Inputs */
+
+.dark input{
+
+    background:#252525;
+    color:white;
+    border:2px solid #4ECDC4;
+
+}
+
+
+.dark input::placeholder{
+    color:#aaa;
+}
+
+
+.dark input:focus{
+
+    border-color:#63ffff;
+    box-shadow:0 0 8px rgba(78,205,196,.5);
+
+}
+
+
+/* Password Hint */
+
+.dark .hint{
+    color:#bbb;
+}
+
+
+/* Checkbox */
+
+.dark .checkbox{
+
+    color:white;
+
+}
+
+
+.dark .checkbox input{
+
+    accent-color:#4ECDC4;
+
+}
+
+
+/* Signup Button */
+
+.dark button{
+
+    background:#4ECDC4;
+    color:#111;
+
+}
+
+
+.dark button:hover{
+
+    background:#35bdbd;
+
+}
+
+
+/* Login Text */
+
+.dark .login{
+
+    color:#ddd;
+
+}
+
+
+.dark .login a{
+
+    color:#4ECDC4;
+
+}
+
+
+/* Smooth Animation */
+
+.form-box,
+input,
+button{
+
+    transition:
+    color .3s ease,
+    border .3s ease,
+    box-shadow .3s ease;
+
+}

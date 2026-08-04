@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice</title>
+
+    <link rel="stylesheet" href="MLPstyle.css">
+
+</head>
+
+<body>
+
+    <!-- Splash Screen -->
+
+    <div id="splash">
+
+        <h1>WebTech Practice</h1>
+
+    </div>
+
+    <!-- Main Page -->
+
+    <div id="main">
+
+        <header>
+
+            <div class="logo">
+                <h2>WebTech Practice</h2>
+            </div>
+
+            <nav>
+
+                <button class="navbtn" onclick="scrollToSection('About')">About</button>
+
+                <button class="navbtn" onclick="scrollToSection('Include')">Services</button>
+
+                <button class="navbtn themeBtn" >Theme</button>
+
+                <button class="login">Login</button>
+
+                <button class="Signup">Sign Up</button>
+
+            </nav>
+
+        </header>
+
+        <section class="hero">
+
+            <div class="left">
+
+                <h1>
+                    Launch your Web Tech<br> practice site in minutes
+                </h1>
+
+                <p>
+
+                    A clean, modern starter template with Login,
+                    Signup,<br>
+
+                    Dashboard, Profile and Logout pages
+                    using only HTML/ CSS/<br> 
+                    
+                    JavaScript and browser
+                    localStorage. Perfect for learning and<br> 
+                    
+                    practicing
+                    web development fundamentals. responsive layouts,
+                    and client-side 
+                    
+                    <br>state management without complex
+                    frameworks or build tools.
+
+                </p>
+
+                <div class="btns">
+
+                    <button class="Signup">
+                        Sign Up
+                    </button>
+
+                    <button class="account">
+                        I already have an account
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="slider">
+
+                <button class="arrow" onclick="prevSlide()">
+                    ❮
+                </button>
+
+                <div class="slide-content">
+
+                    <h2 id="slideTitle">
+
+                        Complete Auth Flow
+
+                    </h2>
+
+                    <p id="slideText">
+
+                        Beautiful dark/light mode with smooth transitions,
+                        persisted settings across all pages and a modern,
+                        responsive authentication experience.
+
+                    </p>
+
+                    <div class="dots">
+
+                        <span class="dot active"></span>
+
+                        <span class="dot"></span>
+
+                        <span class="dot"></span>
+
+                    </div>
+
+                </div>
+
+                <button class="arrow" onclick="nextSlide()">
+                    ❯
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="about" id="About">
+
+            <h1>About This Project</h1>
+
+            <p>
+
+                This comprehensive template is designed for
+                students and developers to practice modern<br>
+                web fundamentals including responsive layouts,
+                accessible forms, client-side state management,and<br>
+                component architecture and authentication flows
+                without any frameworks or complex build process.
+
+            </p>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+            <div class="about-box">
+                Single-file pages you can open directly in any modern browser.
+            </div>
+
+        </section>
+
+        <section class="include" id="Include">
+
+            <h1>What's Included</h1>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and<br> seamless localStorage integration.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and<br> seamless localStorage integration.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and<br> seamless localStorage integration.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and<br> seamless localStorage integration.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and <br>seamless localStorage integration.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Authentication Templates</h3>
+
+                    <p>
+                        Beautiful login and signup forms with
+                        real-<br>time validation, error handling,
+                        and<br> seamless localStorage integration.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <div>
+
+                <p>
+
+                    ©2025 WebTech Practice.
+                    Built for learning and growth.
+
+                </p>
+
+            </div>
+
+            <div class="foot">
+
+                <button class="navbtn" onclick="scrollToSection('About')">About</button>
+
+                    <button class="navbtn" onclick="scrollToSection('Include')">Services</button>
+
+                    <button class="navbtn themeBtn">Theme</button>
+
+                    <button class="login">Login</button>
+
+                    <button class="Signup">Sign Up</button>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="MLPscript.js"></script>
+    <script src="themeBtn.js"></script>
+
+</body>
+
+</html>

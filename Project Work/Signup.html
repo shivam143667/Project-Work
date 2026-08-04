@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="Signup.css">
+    <link rel="stylesheet" href="SignUpTheme.css">
+    <link rel="stylesheet" href="themeBtn.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="form-box">
+
+            <h1>Create your account</h1>
+
+            <p class="subtitle">
+                Sign up to access the practice dashboard.
+            </p>
+
+            <form id="signupForm">
+
+                <div class="row">
+
+                    <div class="input-box">
+                        <label>First name:</label>
+                        <input type="text" id="firstName" placeholder="Enter First Name">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Last Name:</label>
+                        <input type="text" id="lastName" placeholder="Enter Last Name">
+                    </div>
+
+                </div>
+
+                <div class="input-box">
+                    <label>Email Address:</label>
+                    <input type="email" id="email" placeholder="Enter your email address">
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+                        <label>Password:</label>
+                        <input type="password" id="password" placeholder="Enter Password">
+
+                        <p class="hint">
+                            Use at least 6 characters, with letter & number
+                        </p>
+
+                    </div>
+
+                    <div class="input-box">
+                        <label>Confirm Password:</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                    </div>
+
+                </div>
+
+                <div class="checkbox">
+
+                    <input type="checkbox" id="check">
+
+                    <label for="check" id="label">
+                        I agree to the Terms
+                    </label>
+
+                </div>
+
+                <button type="submit">
+                    Create Account
+                </button>
+
+                <p class="login">
+                    Already have account?
+                    <a href="Login.html">Sign in</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="Signup.js"></script>
+    <script src="themeBtn.js"></script>
+
+</body>
+
+</html>

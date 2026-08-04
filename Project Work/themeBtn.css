@@ -1,0 +1,25 @@
+body {
+    background:#f4f8fc;
+    color:#111;
+    transition:0.3s;
+}
+
+
+.dark {
+    background:#111;
+    color:white;
+}
+
+
+.dark header,
+.dark footer {
+    background:#050505;
+}
+
+
+.dark .card,
+.dark .slider,
+.dark .about-box {
+    background:#222;
+    color:white;
+}

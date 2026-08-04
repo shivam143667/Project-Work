@@ -1,0 +1,55 @@
+/* DARK THEME */
+
+body.dark{
+    background:#111;
+    color:white;
+}
+
+
+body.dark .container{
+    background:#1e1e1e;
+    color:white;
+    box-shadow:0 8px 25px rgba(0,0,0,.5);
+    border-top:5px solid #4ECDC4;
+}
+
+
+body.dark h1,
+body.dark label{
+    color:white;
+}
+
+
+body.dark .subtitle,
+body.dark small{
+    color:#ccc;
+}
+
+
+body.dark input{
+    background:#252525;
+    color:white;
+    border-color:#4ECDC4;
+}
+
+
+body.dark input::placeholder{
+    color:#999;
+}
+
+
+body.dark .options a,
+body.dark .signup a{
+    color:#4ECDC4;
+}
+
+
+body.dark button{
+    background:#4ECDC4;
+    color:#111;
+}
+
+
+body.dark button:hover{
+    background:#35bdbd;
+}
